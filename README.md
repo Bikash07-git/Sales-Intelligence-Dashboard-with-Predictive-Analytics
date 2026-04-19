@@ -25,7 +25,7 @@ The dataset used in this project contains the following columns:
 - `Total Amount`: Total cost of the transaction
 
 ## Installation & Requirements
-Ensure you have Python installed along with the required libraries.
+Ensure that you have Python installed along with the required libraries.
 
 Install dependencies using:
 ```bash
